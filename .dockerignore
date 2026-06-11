@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+.env.backup
+/vendor
+/node_modules
+database/*.sqlite
+database/*.sqlite-journal
+/storage/logs/*
+.phpunit.result.cache
+.DS_Store
